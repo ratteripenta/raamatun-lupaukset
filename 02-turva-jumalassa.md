@@ -1,89 +1,80 @@
-# OT
+# Turva Jumalassa
 
-Numbers 6:24–26 – "The LORD bless you, and keep you… and give you peace."
+## Vanha Testamentti
 
-Deuteronomy 33:27 – The eternal God is your dwelling place; underneath are the everlasting arms.
+Herra on sorrettujen turva, hän on suoja ahdingon aikana. Sinuun luottavat kaikki, jotka tuntevat sinut. Sinä, Herra, et hylkää ketään, joka etsii sinulta apua.
+Psalmit 9:10-11
 
-Psalm 4:8 – "In peace I will both lay myself down and sleep, for you, LORD alone, make me live in safety."
+Jumalan ohjeet ovat täydelliset, Herran sana on kirkas ja puhdas. Kuin kilpi hän suojaa niitä, jotka hakevat hänestä turvaa.
+Psalmit 18:31
 
-Psalm 23 – The whole psalm: provision, guidance, protection, and dwelling in his house forever.
+Kuinka suuri onkaan sinun hyvyytesi! Se on ehtymätön aarre niille, jotka sinua pelkäävät. Kaikkien nähden sinä annat apusi niille, jotka turvautuvat sinuun. Sinä suljet heidät armosi suojiin, otat heidät turvaan majaasi. Sinne eivät ulotu ihmisten juonet, eivät syyttävät puheet.
+Psalmit 31:20-21
 
-Psalm 27:1 – The LORD is my light, my salvation, and the strength of my life.
+Niitä, jotka turvaavat Herraan, ei kohtaa tuomio. Hän lunastaa heidät vapaiksi.
+Psalmit 34:23
 
-Psalm 32:7 – You are my hiding place; you will preserve me from trouble.
+Mutta vanhurskaat saavat avun Herralta, hän on heidän turvansa ahdingon aikana. Herra auttaa heitä ja vapauttaa heidät. Hän päästää heidät jumalattomien käsistä, pelastaa heidät, kun he pakenevat hänen suojiinsa.
+Psalmit 37:39-40
 
-Psalm 34:7 – The angel of the LORD encamps around those who fear him, and delivers them.
+Kun pelko minut valtaa, minä turvaudun sinuun. Sinun sanaasi, Jumala, minä ylistän, sinuun minä luotan, en pelkää mitään. Mitä voi minulle kukaan kuolevainen?
+Psalmit 56:4-5
 
-Psalm 37:25–26 – The righteous are not forsaken, and their children are blessed.
+Hiljene, sieluni, Jumalan edessä! Hän antaa minulle toivon. Hän on kallio, hän on minun pelastukseni, hän on linnani, minä en horju. Jumalassa on pelastukseni ja kunniani. Hän on luja kallio, hänessä on turvani.
+Psalmit 62:6-8
 
-Psalm 46:1–3 – God is our refuge and strength, a very present help in trouble.
+Se, joka asuu Korkeimman suojassa ja yöpyy Kaikkivaltiaan varjossa, sanoo näin: "Sinä, Herra, olet linnani ja turvapaikkani. Jumalani, sinuun minä turvaan."
+Psalmit 91:1-2
 
-Psalm 91 – The whole psalm: dwelling in the shelter of the Most High, and no evil befalling your tent.
+Herra sanoo: Minä pelastan hänet, koska hän turvaa minuun. Hän tunnustaa minun nimeäni, siksi suojelen häntä.
+Psalmit 91:14
 
-Psalm 102:28 – The children of your servants will continue; their offspring will be established before you.
+Oikeamielinen ei koskaan horju, hänet muistetaan ikuisesti. Ei hän pelkää pahoja viestejä vaan luottaa vakain mielin Herraan.
+Psalmit 112:6-7
 
-Psalm 103:17–18 – His loving kindness is on those who fear him, and his righteousness to children's children.
+Kuin Siionin vuori on Herraan luottava kansa, se ei horju vaan kestää iäti.
+Psalmit 125:1
 
-Psalm 112:1–2 – The one who fears the LORD is blessed; his offspring will be mighty in the land.
+Joka ihmisiä pelkää, on pelkonsa vanki, joka luottaa Herraan, on turvassa.
+Sananlaskujen kirja 29:25
 
-Psalm 121 – The whole psalm: he will keep your going out and coming in, forever.
+Jumalan jokainen sana on tulessa koeteltu, hän on niiden kilpi, jotka häneen turvaavat.
+Sananlaskujen kirja 30:5
 
-Psalm 125:1–2 – As the mountains surround Jerusalem, so the LORD surrounds his people.
+Sille, jonka mieli on luja ja vakaa, sinä turvaat rauhan, kun hän turvautuu sinuun. Ajasta aikaan luottakaa Herraan, sillä Herrassa on turva, Herra on ikuinen kallio.
+Jesajan kirja 26:3-4
 
-Psalm 128 – The whole psalm: a blessed home, a fruitful wife, and children around your table.
+Näin sanoo Herra Jumala, Israelin Pyhä: Jos käännytte ja pysytte levollisina, te pelastutte, hiljainen luottamus on teidän voimanne.
+Jesajan kirja 30:15
 
-Proverbs 3:24–26 – You will lie down unafraid, for the LORD will be your confidence.
+Minun Jumalani lähetti enkelin sulkemaan leijonien kidan, eivätkä ne vahingoittaneet minua, koska Jumalani havaitsi minut viattomaksi.
+Danielin kirja 6:23a
 
-Proverbs 14:26 – In the fear of the LORD is a secure fortress, and he will be a refuge for his children.
+Hyvä on Herra, turvapaikka hädän päivänä, hän tuntee ne, jotka luottavat häneen.
+Nahumin kirja 1:7
 
-Proverbs 18:10 – The name of the LORD is a strong tower; the righteous run to him and are safe.
+## Uusi Testamentti
 
-Isaiah 43:1–2 – When you pass through the waters, he will be with you; the fire will not burn you.
+Älköön sydämenne olko levoton. Uskokaa Jumalaan ja uskokaa minuun.
+Evankeliumi Johanneksen mukaan 14:1
 
-Isaiah 44:3 – He will pour his Spirit on your descendants and his blessing on your offspring.
+Kirjoituksissa sanotaan: "Yksikään, joka häneen uskoo, ei joudu häpeään."
+Kirje roomalaisille 10:11
 
-Isaiah 54:13–14, 17 – Your children will be taught by the LORD; no weapon formed against you will prevail.
+Älkää olko mistään huolissanne, vaan saattakaa aina se, mitä tarvitsette, rukoillen, anoen ja kiittäen Jumalan tietoon. Silloin Jumalan rauha, joka ylittää kaiken ymmärryksen, varjelee teidän sydämenne ja ajatuksenne, niin että pysytte Kristuksessa Jeesuksessa.
+Kirje filippiläisille 4:6-7
 
-Isaiah 59:21 – His Spirit and words will not depart from your mouth, your children's, or your grandchildren's.
+En silti häpeä, sillä tiedän, keneen uskon, ja olen varma siitä, että hän kykenee varjelemaan sen, mikä on minun haltuuni uskottu, aina tulemisensa päivään asti.
+Toinen kirje Timoteukselle 1:12b
 
-Jeremiah 32:39–40 – One heart and one way, for their good and their children's after them, in an everlasting covenant.
+Sen tähden me voimme turvallisin mielin sanoa: Herra on minun auttajani, siksi en pelkää. Mitä voisi ihminen minulle tehdä?
+Kirje heprealaisille 13:6
 
-Nahum 1:7 – The LORD is good, a stronghold in the day of trouble; he knows those who take refuge in him.
+ja voimallaan Jumala varjelee teidät uskossa, niin että te saavutatte pelastuksen, joka on valmiina saatettavaksi ilmi lopunaikana.
+Ensimmäinen Pietarin kirje 1:5
 
-# NT
+Sen tähden ne, jotka joutuvat kärsimään, jos niin on Jumalan tahto, antakoot elämänsä uskollisen Luojan haltuun ja tehkööt edelleen sitä, mikä on hyvää.
+Ensimmäinen Pietarin kirje 4:19
 
-Luke 12:6–7 – Even the hairs of your head are all counted; don't be afraid.
-
-John 14:27 – "Peace I leave with you. My peace I give to you… Don't let your heart be troubled."
-
-John 16:33 – In the world you have trouble, but be of good cheer; he has overcome the world.
-
-Acts 2:39 – The promise is to you, to your children, and to all who are far off.
-
-Acts 16:31 – "Believe in the Lord Jesus Christ, and you will be saved, you and your household."
-
-Romans 8:31 – If God is for us, who can be against us?
-
-Romans 8:35–37 – In all these things we are more than conquerors through him who loved us.
-
-1 Corinthians 7:14 – Through a believing parent, the children are holy.
-
-Ephesians 6:1–3 – Honouring father and mother carries the promise that it may be well with you and you may live long.
-
-Philippians 4:6–7 – The peace of God will guard your hearts and thoughts in Christ Jesus.
-
-Colossians 3:3 – Your life is hidden with Christ in God.
-
-2 Thessalonians 3:3 – The Lord is faithful, who will establish you and guard you from the evil one.
-
-2 Timothy 1:12 – He is able to guard what I have committed to him.
-
-2 Timothy 4:18 – The Lord will deliver me from every evil work and preserve me for his heavenly Kingdom.
-
-1 Peter 1:5 – You are guarded by the power of God through faith.
-
-1 Peter 5:7 – Cast all your worries on him, because he cares for you.
-
-1 John 4:4 – Greater is he who is in you than he who is in the world.
-
-1 John 5:18 – He who was born of God keeps him, and the evil one doesn't touch him.
+Heittäkää kaikki murheenne hänen kannettavakseen, sillä hän pitää teistä huolen.
+Ensimmäinen Pietarin kirje 5:7
