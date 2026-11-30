@@ -1,4 +1,6 @@
-# Vanha Testamentti
+# Jumalan uskollisuus
+
+## Vanha Testamentti
 
 Jumala ei ole ihminen: hän ei valehtele, hän ei muuta mieltään. Hänkö ei tekisi, mitä sanoo? Hänkö ei pitäisi, mitä lupaa?
 Neljäs Mooseksen kirja 23:19
@@ -48,7 +50,7 @@ Hesekielin kirja 12:25
 Minä, Herra, en muutu, ettekä tekään, Jaakobin jälkeläiset, ole entisestänne muuttuneet
 Malakian kirja 3:6
 
-# Uusi Testamentti
+## Uusi Testamentti
 
 Autuas sinä, joka uskoit! Herran sinulle antama lupaus on täyttyvä!
 Evankeliumi Luukkaan mukaan 1:45
