@@ -1,77 +1,87 @@
 # OT
 
-Numbers 23:19 – "God is not a man, that he should lie, nor a son of man, that he should repent."
+Jumala ei ole ihminen: hän ei valehtele, hän ei muuta mieltään. Hänkö ei tekisi, mitä sanoo? Hänkö ei pitäisi, mitä lupaa?
+Neljäs Mooseksen kirja 23:19
 
-Deuteronomy 7:9 – "The LORD your God himself is God, the faithful God, who keeps covenant and loving kindness with them who love him and keep his commandments to a thousand generations."
+Tietäkää siis, että vain Herra, teidän Jumalanne, on Jumala. Häneen voi luottaa, hän pitää voimassa liittonsa. Tuhansien sukupolvien ajan hän on uskollinen niille, jotka rakastavat häntä ja pitävät hänen käskynsä, 
+Viides Mooseksen kirja 7:9
 
-Deuteronomy 31:6, 8 – "He will not fail you nor forsake you."
+Niistä lupauksista, jotka Herra oli Israelille antanut, ei yksikään jäänyt täyttymättä. Kaikki lupaukset kävivät toteen.
+Joosuan kirja 21:45
 
-Joshua 1:5, 9 – "I will not fail you nor forsake you… the LORD your God is with you wherever you go."
+Älkää koskaan unohtako, että Herra, teidän Jumalanne, ei ole jättänyt täyttämättä ainoatakaan teille antamaansa lupausta. Ne ovat kaikki täyttyneet. 
+Joosuan kirja 23:14
 
-Joshua 23:14 – Not one thing has failed of all the good things the LORD promised; all have happened.
+Kiitetty olkoon Herra, joka lupauksensa mukaisesti on antanut kansalleen Israelille turvallisen asuinsijan. Yksikään hänen lupauksistaan, jotka hänen palvelijansa Mooses välitti kansalle, ei ole jäänyt täyttymättä. 
+Ensimmäinen kuninkaiden kirja 8:56
 
-1 Samuel 12:22 – The LORD will not forsake his people, for his great name's sake.
+Mutta armoani minä en ota heiltä pois, minun uskollisuuteni ei horju. Minä en riko liittoani, en muuta sitä, minkä olen luvannut. Minä olen vannonut pyhän nimeni kautta, ja minun valani pitää. En valehdellut, kun lupasin Daavidille: ’Sinun sukusi pysyy iäti, sinun valtaistuimesi kestää edessäni niin kauan kuin aurinko, se pysyy ikuisesti niin kuin kuu.’ Korkeuksissa on uskollinen todistaja.
+Psalmit 89:34-38
 
-1 Kings 8:56 – Not one word has failed of all his good promise.
+Hän muistaa aina liittonsa, tuhansille sukupolville antamansa lupauksen,
+Psalmit 105:8
 
-Psalm 36:5 – Your loving kindness reaches to the heavens, your faithfulness to the skies.
+Iankaikkisesti pysyy sinun sanasi, Herra, vahvana taivaissa. Sinun uskollisuutesi kestää polvesta polveen, sinä perustit maan, ja se pysyy.
+Psalmit 119:89-90
 
-Psalm 89:1–2, 33–34 – "My covenant I will not break, nor alter what my lips have uttered."
+Minä rukoilen sinua kumartuneena sinun pyhään temppeliisi päin ja kiitän sinun nimeäsi sinun armosi ja totuutesi tähden; sillä sinä olet osoittanut, että sinun lupauksesi on suuri yli kaiken, mitä sinun nimesi ilmoittaa.
+Psalmit 138:2
 
-Psalm 94:14 – The LORD won't reject his people, nor forsake his inheritance.
+Ruoho kuivuu, kukkanen lakastuu, mutta meidän Jumalamme sana pysyy iankaikkisesti.
+Jesaja 40:8
 
-Psalm 100:5 – His loving kindness endures forever, his faithfulness to all generations.
+Minkä olen puhunut, sen minä myös toteutan; mitä olen aivoitellut, sen minä myös teen.
+Jesaja 46:11b
 
-Psalm 119:89–90 – His word is settled in heaven; his faithfulness is to all generations.
+Vaikka vuoret järkkyisivät ja kukkulat horjuisivat, minun rakkauteni sinuun ei järky eikä minun rauhanliittoni horju, sanoo Herra, sinun armahtajasi.
+Jesajan kirja 54:10
 
-Psalm 145:13 – The LORD is faithful in all his words.
+Niin kuin sade ja lumi tulevat taivaasta eivätkä sinne palaa vaan kastelevat maan, joka hedelmöityy ja versoo ja antaa kylväjälle siemenen ja nälkäiselle leivän, niin käy myös sanan, joka minun suustani lähtee: se ei tyhjänä palaa vaan täyttää tehtävän, jonka minä sille annan, ja saa menestymään kaiken, mitä varten sen lähetän.
+Jesajan kirja 55:10-11
 
-Isaiah 41:10 – "Don't be afraid, for I am with you… I will strengthen you. Yes, I will help you."
+Herra kysyi minulta: "Mitä näet, Jeremia?" Minä vastasin: "Näen mantelipuun oksan." "Oikein, se on mantelipuun oksa", sanoi Herra, "minä itse valvon, että sanani toteutuu."
+Jeremian kirja 1:11-12
 
-Isaiah 46:4 – "Even to old age I am he… I have made, and I will bear. Yes, I will carry, and will deliver."
+Minä, Herra, puhun, ja minkä puhun, se toteutuu, se ei enää viivy. Vielä teidän aikananne, te niskoittelijat, minä toteutan sen minkä teille puhun. Näin sanoo Herra Jumala.
+Hesekielin kirja 12:25
 
-Isaiah 49:15–16 – He will not forget you; you are engraved on the palms of his hands.
+Minä, Herra, en muutu, ettekä tekään, Jaakobin jälkeläiset, ole entisestänne muuttuneet
+Malakian kirja 3:6
 
-Isaiah 54:10 – The mountains may depart, but his loving kindness will not depart from you.
+New Testament
 
-Lamentations 3:22–23 – His compassions don't fail; they are new every morning; great is his faithfulness.
+Autuas sinä, joka uskoit! Herran sinulle antama lupaus on täyttyvä!
+Evankeliumi Luukkaan mukaan 1:45
 
-Zephaniah 3:17 – The LORD is among you, a mighty one who will save; he will rejoice over you with singing.
+Taivas ja maa katoavat, mutta minun sanani eivät katoa.
+Evankeliumi Luukkaan mukaan 21:33
 
-Malachi 3:6 – "I, the LORD, don't change."
+Abraham ei ollut epäuskoinen eikä epäillyt Jumalan lupausta, vaan sai voimaa uskostaan. Hän antoi Jumalalle kunnian varmana siitä, että Jumala pystyy tekemään sen mitä on luvannut. 
+Kirje roomalaisille 4:20-21
 
-# NT
+Jumala ei peruuta lahjojaan eikä antamaansa kutsua. 
+Kirje roomalaisille 11:29
 
-Matthew 28:20 – "I am with you always, even to the end of the age."
+Ovathan Jumalan lupaukset, niin monta kuin niitä on, saaneet hänessä vahvistuksen. Siksi mekin vastaamme hänen kauttaan: "Aamen", Jumalan kunniaksi. 
+Toinen kirje korinttilaisille 1:20
 
-John 10:28–29 – No one will snatch his sheep out of his hand or the Father's hand.
+Jos olemme uskottomia, hän pysyy silti uskollisena, sillä omaa olemustaan hän ei voi kieltää.
+Toinen kirje Timoteukselle 2:13
 
-Romans 8:28 – All things work together for good for those who love God.
+apostoli sen iankaikkisen elämän toivon perusteella, jonka Jumala, joka ei valhettele, on luvannut ennen ikuisia aikoja — 
+Kirje Tiitukselle 1:2
 
-Romans 8:38–39 – Nothing will be able to separate us from the love of God in Christ Jesus our Lord.
+Ihmiset vannovat jonkun itseään suuremman nimeen. Vala merkitsee heille asian vahvistusta, se lopettaa kaikki vastaväitteet. Siksi myös Jumala vannoi lupauksensa takeeksi vielä valan. Hän tahtoi tällä erityisellä tavalla osoittaa niille, joita lupaus koskee, että hänen päätöksensä ei muutu. 
+Kirje heprealaisille 6:16-17
 
-Romans 11:29 – The gifts and the calling of God are irrevocable.
+Pysykäämme horjumatta tunnustuksessa ja toivossa, sillä hän, joka on antanut meille lupauksensa, on luotettava. 
+Kirje heprealaisille 10:23
 
-1 Corinthians 1:9 – "God is faithful, through whom you were called into the fellowship of his Son."
+Jokainen hyvä anti ja jokainen täydellinen lahja tulee ylhäältä, taivaan tähtien Isältä, jonka luona ei mikään muutu, ei valo vaihdu varjoksi. 
+Jaakobin kirje 1:17
 
-1 Corinthians 10:13 – God is faithful and will not let you be tempted beyond what you are able, but will provide the way of escape.
+Ei Herra vitkastele täyttäessään lupaustaan, vaikka hän joidenkin mielestä on myöhässä. Päinvastoin: hän on kärsivällinen teitä kohtaan, koska ei halua kenenkään tuhoutuvan vaan tahtoo, että kaikki kääntyisivät.
+Toinen Pietarin kirje 3:9
 
-2 Corinthians 1:20 – However many are the promises of God, in him is the "Yes."
-
-Philippians 1:6 – He who began a good work in you will complete it until the day of Jesus Christ.
-
-1 Thessalonians 5:23–24 – He who calls you is faithful, and he will also do it.
-
-2 Timothy 2:13 – If we are faithless, he remains faithful; he can't deny himself.
-
-Hebrews 10:23 – He who promised is faithful.
-
-Hebrews 13:5 – "I will in no way leave you, neither will I in any way forsake you."
-
-Hebrews 13:8 – Jesus Christ is the same yesterday, today, and forever.
-
-James 1:17 – Every good gift is from the Father of lights, with whom there is no variation.
-
-1 John 1:9 – If we confess our sins, he is faithful and righteous to forgive us.
-
-Jude 24–25 – He is able to keep you from stumbling and present you faultless before his glory.
+Jeesus Kristus on sama eilen, tänään ja ikuisesti.
+Kirje heprealaisille 13:8
