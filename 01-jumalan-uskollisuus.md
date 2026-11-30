@@ -19,19 +19,19 @@ Minä rukoilen sinua kumartuneena sinun pyhään temppeliisi päin ja kiitän si
 
 Ruoho kuivuu, kukkanen lakastuu, mutta meidän Jumalamme sana pysyy iankaikkisesti. (*Jesaja 40:8*)
 
-Minkä olen puhunut, sen minä myös toteutan; mitä olen aivoitellut, sen minä myös teen. (*Jesaja )46:11b*
+Minkä olen puhunut, sen minä myös toteutan; mitä olen aivoitellut, sen minä myös teen. (*Jesaja 46:11b*)
 
 Vaikka vuoret järkkyisivät ja kukkulat horjuisivat, minun rakkauteni sinuun ei järky eikä minun rauhanliittoni horju, sanoo Herra, sinun armahtajasi. (*Jesajan kirja 54:10*)
 
 Niin kuin sade ja lumi tulevat taivaasta eivätkä sinne palaa vaan kastelevat maan, joka hedelmöityy ja versoo ja antaa kylväjälle siemenen ja nälkäiselle leivän, niin käy myös sanan, joka minun suustani lähtee: se ei tyhjänä palaa vaan täyttää tehtävän, jonka minä sille annan, ja saa menestymään kaiken, mitä varten sen lähetän. (*Jesajan kirja 55:10-11*)
 
-Herra kysyi minulta: "Mitä näet, Jeremia?" Minä vastasin: "Näen mantelipuun oksan." "Oikein, se on mantelipuun oksa", sanoi Herra, "minä itse valvon, että sanani toteutuu." (*Jeremian kirja )1:11-12*
+Herra kysyi minulta: "Mitä näet, Jeremia?" Minä vastasin: "Näen mantelipuun oksan." "Oikein, se on mantelipuun oksa", sanoi Herra, "minä itse valvon, että sanani toteutuu." (*Jeremian kirja 1:11-12*)
 
-Minä, Herra, puhun, ja minkä puhun, se toteutuu, se ei enää viivy. Vielä teidän aikananne, te niskoittelijat, minä toteutan sen minkä teille puhun. Näin sanoo Herra Jumala. (*Hesekielin )kirja 12:25*
+Minä, Herra, puhun, ja minkä puhun, se toteutuu, se ei enää viivy. Vielä teidän aikananne, te niskoittelijat, minä toteutan sen minkä teille puhun. Näin sanoo Herra Jumala. (*Hesekielin kirja 12:25*)
 
 Minä, Herra, en muutu, ettekä tekään, Jaakobin jälkeläiset, ole entisestänne muuttuneet (*Malakian kirja 3:6*)
 
-Autuas sinä, joka uskoit! Herran sinulle antama lupaus on täyttyvä! (*Evankeliumi Luukkaan )mukaan 1:45*
+Autuas sinä, joka uskoit! Herran sinulle antama lupaus on täyttyvä! (*Evankeliumi Luukkaan mukaan 1:45*)
 
 Taivas ja maa katoavat, mutta minun sanani eivät katoa. (*Evankeliumi Luukkaan mukaan 21:33*)
 
