@@ -1,3 +1,17 @@
+---
+lang: fi-FI
+papersize: a4
+geometry: margin=2.5cm
+fontsize: 10pt
+mainfont: DejaVu Sans
+sansfont: DejaVu Sans
+monofont: DejaVu Sans Mono
+linestretch: 1.25
+pagestyle: plain
+header-includes:
+  - \renewcommand{\familydefault}{\sfdefault}
+---
+
 # Turva Jumalassa
 
 Herra on sorrettujen turva, hän on suoja ahdingon aikana. Sinuun luottavat kaikki, jotka tuntevat sinut. Sinä, Herra, et hylkää ketään, joka etsii sinulta apua. (*Psalmit 9:10-11*)
@@ -14,7 +28,7 @@ Kun pelko minut valtaa, minä turvaudun sinuun. Sinun sanaasi, Jumala, minä yli
 
 Hiljene, sieluni, Jumalan edessä! Hän antaa minulle toivon. Hän on kallio, hän on minun pelastukseni, hän on linnani, minä en horju. Jumalassa on pelastukseni ja kunniani. Hän on luja kallio, hänessä on turvani. (*Psalmit 62:6-8*)
 
-Se, joka asuu Korkeimman suojassa ja yöpyy Kaikkivaltiaan varjossa, sanoo näin: "Sinä, Herra, olet linnani ja turvapaikkani. Jumalani, sinuun minä turvaan." (*Psalmit 91:1-2*)
+Se, joka asuu Korkeimman suojassa ja yöpyy Kaikkivaltiaan varjossa, sanoo näin: Sinä, Herra, olet linnani ja turvapaikkani. Jumalani, sinuun minä turvaan. (*Psalmit 91:1-2*)
 
 Herra sanoo: Minä pelastan hänet, koska hän turvaa minuun. Hän tunnustaa minun nimeäni, siksi suojelen häntä. (*Psalmit 91:14*)
 
@@ -30,13 +44,11 @@ Sille, jonka mieli on luja ja vakaa, sinä turvaat rauhan, kun hän turvautuu si
 
 Näin sanoo Herra Jumala, Israelin Pyhä: Jos käännytte ja pysytte levollisina, te pelastutte, hiljainen luottamus on teidän voimanne. (*Jesajan kirja 30:15*)
 
-Minun Jumalani lähetti enkelin sulkemaan leijonien kidan, eivätkä ne vahingoittaneet minua, koska Jumalani havaitsi minut viattomaksi. (*Danielin kirja 6:23a*)
-
 Hyvä on Herra, turvapaikka hädän päivänä, hän tuntee ne, jotka luottavat häneen. (*Nahumin kirja 1:7*)
 
 Älköön sydämenne olko levoton. Uskokaa Jumalaan ja uskokaa minuun. (*Evankeliumi Johanneksen mukaan 14:1*)
 
-Kirjoituksissa sanotaan: "Yksikään, joka häneen uskoo, ei joudu häpeään." (*Kirje roomalaisille 10:11*)
+Kirjoituksissa sanotaan: Yksikään, joka häneen uskoo, ei joudu häpeään. (*Kirje roomalaisille 10:11*)
 
 Älkää olko mistään huolissanne, vaan saattakaa aina se, mitä tarvitsette, rukoillen, anoen ja kiittäen Jumalan tietoon. Silloin Jumalan rauha, joka ylittää kaiken ymmärryksen, varjelee teidän sydämenne ja ajatuksenne, niin että pysytte Kristuksessa Jeesuksessa. (*Kirje filippiläisille 4:6-7*)
 

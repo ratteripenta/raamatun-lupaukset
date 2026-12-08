@@ -1,3 +1,17 @@
+---
+lang: fi-FI
+papersize: a4
+geometry: margin=2.5cm
+fontsize: 10pt
+mainfont: DejaVu Sans
+sansfont: DejaVu Sans
+monofont: DejaVu Sans Mono
+linestretch: 1.25
+pagestyle: plain
+header-includes:
+  - \renewcommand{\familydefault}{\sfdefault}
+---
+
 # Menestys ja siunaus Jumalassa
 
 Minä teen sinusta suuren kansan ja siunaan sinua, ja sinun nimesi on oleva suuri ja siinä on oleva siunaus. Minä siunaan niitä, jotka siunaavat sinua, ja kiroan ne, jotka sinua kiroavat, ja sinun saamasi siunaus tulee siunaukseksi kaikille maailman kansoille. (*Ensimmäinen Mooseksen kirja 12:2-3*)
@@ -8,9 +22,9 @@ Muistakaa Herraa, Jumalaanne. Hän yksin antaa teille voimaa hankkia vaurautta. 
 
 Jos kaikessa tottelette Herraa, Jumalaanne, ja tarkoin noudatatte hänen käskyjään, jotka minä teille annan, niin Herra asettaa teidät maan kaikkien kansojen yläpuolelle. (*Viides Mooseksen kirja 28:1*)
 
-Hän tuli nyt Jeesuksen luo ja kysyi: "Mikä käsky on kaikkein tärkein?" Jeesus vastasi: "Tärkein on tämä: ’Kuule, Israel: Herra, meidän Jumalamme, on ainoa Herra. Rakasta Herraa, Jumalaasi, koko sydämestäsi, koko sielustasi ja mielestäsi ja koko voimallasi.’ Toinen on tämä: ’Rakasta lähimmäistäsi niin kuin itseäsi.’ Näitä suurempaa käskyä ei ole." (*Evankeliumi Markuksen mukaan 12:28b-31*)
+Hän tuli nyt Jeesuksen luo ja kysyi: Mikä käsky on kaikkein tärkein? Jeesus vastasi: Tärkein on tämä: ’Kuule, Israel: Herra, meidän Jumalamme, on ainoa Herra. Rakasta Herraa, Jumalaasi, koko sydämestäsi, koko sielustasi ja mielestäsi ja koko voimallasi.’ Toinen on tämä: ’Rakasta lähimmäistäsi niin kuin itseäsi.’ Näitä suurempaa käskyä ei ole. (*Evankeliumi Markuksen mukaan 12:28b-31*)
 
-Nämä siunaukset tulevat teidän osaksenne, kun vain tottelette Herraa, Jumalaanne. "Herra siunaa teitä kaikkialla, missä olettekin. "Siunattuja ovat teidän lapsenne, teidän maanne sato ja teidän karjanne vasikat ja karitsat. "Siunattuja ovat teidän viljakorinne ja taikinakaukalonne. "Olette siunattuja, kun palaatte kotiin. Olette siunattuja, kun lähdette matkaan. "Herra antaa teidän voittaa vihollisenne, jotka nousevat teitä vastaan. He hyökkäävät kimppuunne yhtenä joukkona, mutta hajaantuvat pakoon kaikkiin suuntiin. "Herra antaa teille siunauksensa, hän siunaa vilja-aittanne ja antaa teidän menestyä kaikissa hankkeissanne. Herra siunaa teitä siinä maassa, jonka hän teille antaa. "Jos noudatatte Herran, Jumalanne, käskyjä ja kuljette hänen teitään, hän tekee teistä pyhän kansansa, kuten hän on teille vannonut. Kaikki kansat saavat nähdä, että Herra on ottanut teidät omaksi kansakseen, ja silloin ne pelkäävät teitä. Herra antaa teille runsain mitoin kaikkea hyvää: teille syntyy paljon lapsia, karjanne lisääntyy ja viljelyksenne tuottavat suuren sadon siinä maassa, jonka Herra teidän isillenne vannomallaan valalla on luvannut antaa teille. Herra avaa teille aarreaittansa, taivaan, niin että maa saa sadetta ajallaan, ja hän siunaa teidän kaikki toimenne. Te pystytte antamaan lainaa monille muille kansoille, mutta teidän itsenne ei tarvitse ottaa lainaa muilta. Herra asettaa teidät ensimmäisiksi, ja te nousette muiden silmissä aina vain ylemmäksi, jos tottelette Herran, Jumalanne, käskyjä, jotka minä teille annan, ja noudatatte niitä ja elätte niiden mukaan. Ette saa poiketa oikealle ettekä vasemmalle siltä tieltä, jonka minä teille osoitan. Älkää antautuko palvelemaan vieraita jumalia. (*Viides Mooseksen kirja 28:2-14*)
+Nämä siunaukset tulevat teidän osaksenne, kun vain tottelette Herraa, Jumalaanne. Herra siunaa teitä kaikkialla, missä olettekin. Siunattuja ovat teidän lapsenne, teidän maanne sato ja teidän karjanne vasikat ja karitsat. Siunattuja ovat teidän viljakorinne ja taikinakaukalonne. Olette siunattuja, kun palaatte kotiin. Olette siunattuja, kun lähdette matkaan. Herra antaa teidän voittaa vihollisenne, jotka nousevat teitä vastaan. He hyökkäävät kimppuunne yhtenä joukkona, mutta hajaantuvat pakoon kaikkiin suuntiin. Herra antaa teille siunauksensa, hän siunaa vilja-aittanne ja antaa teidän menestyä kaikissa hankkeissanne. Herra siunaa teitä siinä maassa, jonka hän teille antaa. Jos noudatatte Herran, Jumalanne, käskyjä ja kuljette hänen teitään, hän tekee teistä pyhän kansansa, kuten hän on teille vannonut. Kaikki kansat saavat nähdä, että Herra on ottanut teidät omaksi kansakseen, ja silloin ne pelkäävät teitä. Herra antaa teille runsain mitoin kaikkea hyvää: teille syntyy paljon lapsia, karjanne lisääntyy ja viljelyksenne tuottavat suuren sadon siinä maassa, jonka Herra teidän isillenne vannomallaan valalla on luvannut antaa teille. Herra avaa teille aarreaittansa, taivaan, niin että maa saa sadetta ajallaan, ja hän siunaa teidän kaikki toimenne. Te pystytte antamaan lainaa monille muille kansoille, mutta teidän itsenne ei tarvitse ottaa lainaa muilta. Herra asettaa teidät ensimmäisiksi, ja te nousette muiden silmissä aina vain ylemmäksi, jos tottelette Herran, Jumalanne, käskyjä, jotka minä teille annan, ja noudatatte niitä ja elätte niiden mukaan. Ette saa poiketa oikealle ettekä vasemmalle siltä tieltä, jonka minä teille osoitan. Älkää antautuko palvelemaan vieraita jumalia. (*Viides Mooseksen kirja 28:2-14*)
 
 Noudattakaa siis tämän liiton ehtoja ja eläkää niiden mukaisesti, että menestyisitte kaikissa toimissanne. (*Viides Mooseksen kirja 29:8*)
 
@@ -18,13 +32,13 @@ Pidä tämän lainkirjan sanat aina huulillasi. Tutki lakia päivin ja öin, nii
 
 Muista, mihin Herra, sinun Jumalasi, sinua velvoittaa. Kulje hänen teitään ja noudata hänen säädöksiään ja määräyksiään, hänen lakejaan ja hänen liittonsa ehtoja, jotka ovat Mooseksen laissa. Silloin menestyt kaikessa mitä teet ja kaikkialla minne käännyt, (*Ensimmäinen kuninkaiden kirja 2:3*)
 
-Varhain seuraavana aamuna he lähtivät kulkemaan kohti Tekoan autiomaata. Kun he olivat lähdössä, Josafat astui esiin ja sanoi: "Kuulkaa minua, Juudan kansa ja Jerusalemin asukkaat! Luottakaa Herraan, Jumalaanne, niin kukaan ei teitä voita. Luottakaa hänen profeettojensa sanaan, niin teidän käy hyvin." (*Toinen aikakirja 20:20*)
+Varhain seuraavana aamuna he lähtivät kulkemaan kohti Tekoan autiomaata. Kun he olivat lähdössä, Josafat astui esiin ja sanoi: Kuulkaa minua, Juudan kansa ja Jerusalemin asukkaat! Luottakaa Herraan, Jumalaanne, niin kukaan ei teitä voita. Luottakaa hänen profeettojensa sanaan, niin teidän käy hyvin. (*Toinen aikakirja 20:20*)
 
 Niin kauan kuin Sakarja eli, Ussia palveli Jumalaa, sillä Sakarja ohjasi häntä jumalanpelkoon. Ja niin kauan kuin hän palveli Jumalaa, Jumala antoi hänen menestyä. (*Toinen aikakirja 26:5*)
 
 Hyvä on sen osa, joka ei vaella jumalattomien tavoin, ei astu syntisten teille, ei istu pilkkaajien parissa Hän on kuin puu, vetten äärelle istutettu: se antaa hedelmän ajallaan, eivätkä sen lehdet lakastu. Hän menestyy kaikissa toimissaan. (*Psalmit 1:1,3*)
 
-Iloitkoot ja riemuitkoot ne, jotka suovat minulle minun oikeuteni, ja sanokoot aina: "Ylistetty olkoon Herra, joka tahtoo palvelijansa parasta". (*Psalmit 35:27*)
+Iloitkoot ja riemuitkoot ne, jotka suovat minulle minun oikeuteni, ja sanokoot aina: Ylistetty olkoon Herra, joka tahtoo palvelijansa parasta. (*Psalmit 35:27*)
 
 Sillä Herra Jumala on aurinko ja kilpi; Herra antaa armon ja kunnian, ei hän kiellä hyvää niiltä, jotka nuhteettomasti vaeltavat. (*Psalmit 84:12*)
 
@@ -46,7 +60,7 @@ Siunattu on se mies, joka luottaa Herraan ja panee turvansa häneen! Hän on kui
 
 Älkää siis murehtiko: ’Mitä me nyt syömme?’ tai ’Mitä me juomme?’ tai ’Mistä me saamme vaatteet?’ Tätä kaikkea pakanat tavoittelevat. Teidän taivaallinen Isänne tietää kyllä, että te tarvitsette kaikkea tätä. Etsikää ennen kaikkea Jumalan valtakuntaa ja hänen vanhurskasta tahtoaan, niin teille annetaan kaikki tämäkin. (*Evankeliumi Matteuksen mukaan 6:31-33*)
 
-Jeesus vastasi: "Totisesti: kuka ikinä minun tähteni ja evankeliumin tähden on luopunut talostaan, veljistään tai sisaristaan, äidistään, isästään tai lapsistaan tai pelloistaan, hän saa satakertaisesti: nyt, tässä maailmanajassa, taloja, veljiä ja sisaria, äitejä ja lapsia ja peltoja – tosin myös vainoa – ja tulevassa ajassa hän saa iankaikkisen elämän." (*Evankeliumi Markuksen mukaan 10:29-30*)
+Jeesus vastasi: Totisesti: kuka ikinä minun tähteni ja evankeliumin tähden on luopunut talostaan, veljistään tai sisaristaan, äidistään, isästään tai lapsistaan tai pelloistaan, hän saa satakertaisesti: nyt, tässä maailmanajassa, taloja, veljiä ja sisaria, äitejä ja lapsia ja peltoja – tosin myös vainoa – ja tulevassa ajassa hän saa iankaikkisen elämän. (*Evankeliumi Markuksen mukaan 10:29-30*)
 
 Antakaa, niin teille annetaan. Runsas mitta, tiiviiksi paineltu, ravisteltu ja kukkurainen, annetaan teidän syliinne. Niin kuin te mittaatte, niin teille mitataan. (*Evankeliumi Luukkaan mukaan 6:38*)
 

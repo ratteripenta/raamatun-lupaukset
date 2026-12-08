@@ -1,4 +1,19 @@
+---
+lang: fi-FI
+papersize: a4
+geometry: margin=2.5cm
+fontsize: 10pt
+mainfont: DejaVu Sans
+sansfont: DejaVu Sans
+monofont: DejaVu Sans Mono
+linestretch: 1.25
+pagestyle: plain
+header-includes:
+  - \renewcommand{\familydefault}{\sfdefault}
+---
+
 # Jumalan uskollisuus
+
 Jumala ei ole ihminen: hän ei valehtele, hän ei muuta mieltään. Hänkö ei tekisi, mitä sanoo? Hänkö ei pitäisi, mitä lupaa? (*Neljäs Mooseksen kirja 23:19*)
 
 Tietäkää siis, että vain Herra, teidän Jumalanne, on Jumala. Häneen voi luottaa, hän pitää voimassa liittonsa. Tuhansien sukupolvien ajan hän on uskollinen niille, jotka rakastavat häntä ja pitävät hänen käskynsä,  (*Viides Mooseksen kirja 7:9*)
@@ -25,7 +40,7 @@ Vaikka vuoret järkkyisivät ja kukkulat horjuisivat, minun rakkauteni sinuun ei
 
 Niin kuin sade ja lumi tulevat taivaasta eivätkä sinne palaa vaan kastelevat maan, joka hedelmöityy ja versoo ja antaa kylväjälle siemenen ja nälkäiselle leivän, niin käy myös sanan, joka minun suustani lähtee: se ei tyhjänä palaa vaan täyttää tehtävän, jonka minä sille annan, ja saa menestymään kaiken, mitä varten sen lähetän. (*Jesajan kirja 55:10-11*)
 
-Herra kysyi minulta: "Mitä näet, Jeremia?" Minä vastasin: "Näen mantelipuun oksan." "Oikein, se on mantelipuun oksa", sanoi Herra, "minä itse valvon, että sanani toteutuu." (*Jeremian kirja 1:11-12*)
+Herra kysyi minulta: Mitä näet, Jeremia? Minä vastasin: Näen mantelipuun oksan. Oikein, se on mantelipuun oksa, sanoi Herra, minä itse valvon, että sanani toteutuu. (*Jeremian kirja 1:11-12*)
 
 Minä, Herra, puhun, ja minkä puhun, se toteutuu, se ei enää viivy. Vielä teidän aikananne, te niskoittelijat, minä toteutan sen minkä teille puhun. Näin sanoo Herra Jumala. (*Hesekielin kirja 12:25*)
 
@@ -39,7 +54,7 @@ Abraham ei ollut epäuskoinen eikä epäillyt Jumalan lupausta, vaan sai voimaa 
 
 Jumala ei peruuta lahjojaan eikä antamaansa kutsua.  (*Kirje roomalaisille 11:29*)
 
-Ovathan Jumalan lupaukset, niin monta kuin niitä on, saaneet hänessä vahvistuksen. Siksi mekin vastaamme hänen kauttaan: "Aamen", Jumalan kunniaksi.  (*Toinen kirje korinttilaisille 1:20*)
+Ovathan Jumalan lupaukset, niin monta kuin niitä on, saaneet hänessä vahvistuksen. Siksi mekin vastaamme hänen kauttaan: Aamen, Jumalan kunniaksi.  (*Toinen kirje korinttilaisille 1:20*)
 
 Jos olemme uskottomia, hän pysyy silti uskollisena, sillä omaa olemustaan hän ei voi kieltää. (*Toinen kirje Timoteukselle 2:13*)
 
