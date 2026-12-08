@@ -7,9 +7,14 @@ mainfont: DejaVu Sans
 sansfont: DejaVu Sans
 monofont: DejaVu Sans Mono
 linestretch: 1.25
-pagestyle: plain
 header-includes:
   - \renewcommand{\familydefault}{\sfdefault}
+  - \usepackage{fancyhdr}
+  - \pagestyle{fancy}
+  - \fancyhf{}
+  - \renewcommand{\headrulewidth}{0pt}
+  - \fancyfoot[L]{\itshape Turva Jumalassa}
+  - \fancyfoot[R]{\itshape \thepage}
 ---
 
 # Turva Jumalassa
